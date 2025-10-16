@@ -1,0 +1,28 @@
+{
+  "name": "minimal-http",
+  "version": "1.0.1",
+  "description": "A lightweight Node.js HTTP server framework inspired by Express, with routing, middleware, and convenient response methods.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "keywords": [
+    "node",
+    "http",
+    "server",
+    "framework",
+    "express",
+    "minimal",
+    "middleware",
+    "routing"
+  ],
+  "author": "akshath L M",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akshuu222/minimal-http.git"
+  }
+}
